@@ -1,0 +1,57 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiCalculator",
+      "LiText",
+      "LiCode",
+      "LiPcCase",
+      "LiGithub"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "GitHub": {
+    "iconName": "LiGithub",
+    "iconColor": "#00ff40"
+  },
+  "Computer Science": {
+    "iconName": "LiPcCase",
+    "iconColor": "#ff5c5c"
+  },
+  "Bash": {
+    "iconName": "LiCode",
+    "iconColor": "#297a8e"
+  },
+  "Lectures": {
+    "iconName": "LiText",
+    "iconColor": "#67c186"
+  },
+  "Maths": {
+    "iconName": "LiCalculator",
+    "iconColor": "#90b234"
+  }
+}

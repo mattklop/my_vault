@@ -1,0 +1,12 @@
+{
+  "Appearance-dark@@card-layout-open-dark": false,
+  "Appearance-light@@card-layout-open-light": true,
+  "Appearance-light@@theme-light-style-select": "theme-light-background-adapt",
+  "Appearance-light@@mod-left-split-background-select-light": "mod-left-split-background-transparent-light",
+  "Appearance-light@@mod-right-split-background-select-light": "mod-right-split-background-transparent-light",
+  "Appearance-dark@@mod-left-split-background-select-dark": "mod-left-split-background-transparent-dark",
+  "Appearance-dark@@background-underlying-select-dark": "background-underlying-secondary-dark",
+  "Editor@@line-hover-indicator": true,
+  "Editor@@focus-indicator-list-level": true,
+  "Editor@@focus-indicator-codeblock-line-number": true
+}
